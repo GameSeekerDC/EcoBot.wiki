@@ -1,27 +1,27 @@
-**e<invite** Invite the Bot to your server
+**!!invite** Invite the Bot to your server
 
-**e<summon** Summon the bot to a voice channel
+**!!summon** Summon the bot to a voice channel
 
-**e<nowplaying** See whats playing
+**!!nowplaying** See whats playing
 
-**e<pause** Pause currect music that is playing
+**!!pause** Pause currect music that is playing
 
-**e<permissions** See your current permissions to the bot
+**!!permissions** See your current permissions to the bot
 
-**e<ping** Will reply with **Pong!**,its used to check bot response time
+**!!ping** Will reply with **Pong!**,its used to check bot response time
 
-**e<play** Unpause the bot
+**!!play** Unpause the bot
 
-**e<queue** Check the bots queue list
+**!!queue** Check the bots queue list
 
-**e<request** Request a song
+**!!request** Request a song
 
-**e<setnick** Set a nickname for the bot in your server
+**!!setnick** Set a nickname for the bot in your server
 
-**e<shuffle** Shuffles the songs in queue
+**!!shuffle** Shuffles the songs in queue
 
-**e<skip** Skip current song
+**!!skip** Skip current song
 
-**e<stop** Stops all playback sounds
+**!!stop** Stops all playback sounds
 
-**e<volume** Set the volume for the bot
+**!!volume** Set the volume for the bot
