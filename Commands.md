@@ -8,7 +8,7 @@
 
 **!!permissions** See your current permissions to the bot
 
-**!!ping** Will reply with **Pong!**,its used to check bot response time
+**!!afk** Will set a Afk status for you
 
 **!!play** Unpause the bot
 
