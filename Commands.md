@@ -8,6 +8,8 @@
 
 **!!permissions** See your current permissions to the bot
 
+**!!ping** Will reply with the latency of the bot after Processing
+
 **!!afk** Will set a Afk status for you
 
 **!!play** Unpause the bot
